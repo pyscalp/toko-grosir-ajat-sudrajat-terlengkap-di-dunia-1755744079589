@@ -1,0 +1,7 @@
+<!-- public/images/gallery-1.svg -->
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="300" height="200" fill="#0A3D62"/>
+<path d="M0 150L75 50L150 100L225 0L300 100V200H0V150Z" fill="#00B894"/>
+<circle cx="150" cy="100" r="40" fill="#FFC312"/>
+<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#F5F6FA">Produk 1</text>
+</svg>

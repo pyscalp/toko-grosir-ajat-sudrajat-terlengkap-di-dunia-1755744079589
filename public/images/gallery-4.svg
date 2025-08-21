@@ -1,0 +1,5 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="300" height="200" fill="#FFC312"/>
+<path d="M0 0L300 200M300 0L0 200" stroke="#0A3D62" stroke-width="20"/>
+<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#2C3A47">Produk 4</text>
+</svg>
